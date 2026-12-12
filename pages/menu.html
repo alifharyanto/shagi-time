@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — Shagi.time | Shabu &amp; Grill Citayam</title>
+  <meta name="description"
+    content="Lihat menu Shagi.time: shabu, grill, nasi kulit, sate, salad buah, dessert cup, pisang ijo, dan paket hemat.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Menu — Shagi.time">
+  <meta property="og:description" content="Pilih menu, ajak teman, terus tambah kuah gratis sepuasnya.">
+  <meta property="og:image" content="../assets/images/og-shagi.svg">
+  <meta name="theme-color" content="#fffaf3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../style/reset.css">
+  <link rel="stylesheet" href="../style/variables.css">
+  <link rel="stylesheet" href="../style/base.css">
+  <link rel="stylesheet" href="../style/components.css">
+  <link rel="stylesheet" href="../style/pages/menu.css">
+  <script defer src="../script/data/menu-data.js"></script>
+  <script defer src="../script/data/branch-data.js"></script>
+  <script defer src="../script/main.js"></script>
+  <script defer src="../script/menu.js"></script>
+</head>
+
+<body data-root="..">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="../index.html" aria-label="Shagi.time, ke beranda">shagi<span
+          class="brand__dot">.</span>time</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-links"
+        aria-label="Buka menu"><span class="nav__toggle-lines" aria-hidden="true"></span></button>
+      <ul class="nav__links" id="primary-links">
+        <li><a href="../index.html">Beranda</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="lokasi.html">Lokasi</a></li>
+        <li><a href="home-service.html">Home service</a></li>
+        <li><a href="reels.html">Reels</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+        <li><a class="button button--tomato nav__order" href="#" data-whatsapp
+            data-message="Halo Shagi.time, aku mau tanya menu.">Pesan sekarang</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro menu-intro">
+      <div class="container" data-reveal>
+        <p class="eyebrow">Menu Shagi.time</p>
+        <h1>Scroll dulu,<br><span>lapar belakangan.</span></h1>
+        <p>Shabu, grill, nasi, sampai yang manis-manis. Foto asli menyusul—silakan ganti poster di folder menu.</p>
+        <span class="sticker">Mulai Rp10rb / Rp25rb</span>
+      </div>
+    </section>
+    <section class="section menu-section">
+      <div class="container">
+        <div class="menu-filters" role="group" aria-label="Filter kategori menu" data-menu-filters>
+          <button type="button" data-category="Semua" aria-pressed="true">Semua</button>
+          <button type="button" data-category="Shabu" aria-pressed="false">Shabu</button>
+          <button type="button" data-category="Grill" aria-pressed="false">Grill</button>
+          <button type="button" data-category="Dessert/Minuman" aria-pressed="false">Dessert/Minuman</button>
+          <button type="button" data-category="Paket" aria-pressed="false">Paket</button>
+          <button type="button" data-category="Topping" aria-pressed="false">Topping</button>
+          <button type="button" data-category="Home Service" aria-pressed="false">Home Service</button>
+        </div>
+        <div class="menu-grid" data-menu-grid aria-live="polite"></div>
+        <p class="menu-note">Harga dan ketersediaan bisa berubah. Biar pasti, tanya kami lewat WhatsApp ya.</p>
+        <div class="menu-order"><a class="button button--tomato" href="#" data-whatsapp
+            data-message="Halo Shagi.time, aku mau pesan menu.">Pesan lewat WA <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <div class="lightbox" data-lightbox hidden>
+      <div class="lightbox__dialog" role="dialog" aria-modal="true" aria-label="Tampilan menu diperbesar">
+        <button class="lightbox__close" type="button" aria-label="Tutup foto">×</button>
+        <button class="lightbox__arrow lightbox__arrow--prev" type="button" aria-label="Menu sebelumnya">‹</button>
+        <figure class="lightbox__figure">
+          <div class="lightbox__fallback" data-lightbox-fallback>Foto menu belum ditambahkan</div>
+          <img class="lightbox__image" data-lightbox-image alt="" hidden>
+          <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+        </figure>
+        <button class="lightbox__arrow lightbox__arrow--next" type="button" aria-label="Menu berikutnya">›</button>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><a class="brand" href="../index.html">shagi<span class="brand__dot">.</span>time</a>
+          <p>Waktunya shabu &amp; grill.<br>By jualan.ameng · sejak 2020.</p>
+        </div>
+        <div>
+          <p class="eyebrow">Jelajahi</p>
+          <ul class="footer__links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="lokasi.html">Lokasi</a></li>
+            <li><a href="home-service.html">Home service</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Sapa kami</p>
+          <ul class="footer__links">
+            <li><a href="#" data-social="instagram">Instagram @shagi.time</a></li>
+            <li><a href="#" data-social="whatsapp">WhatsApp</a></li>
+            <li><a href="#" data-social="website">msha.ke/shagi.time</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 Shagi.time by jualan.ameng</div>
+    </div>
+  </footer>
+  <a class="floating-wa" href="#" data-whatsapp data-message="Halo Shagi.time, aku mau pesan."
+    aria-label="Pesan Shagi.time lewat WhatsApp">WA</a>
+</body>
+
+</html>

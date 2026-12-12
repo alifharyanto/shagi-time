@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Service Shabu &amp; Grill — Shagi.time</title>
+  <meta name="description" content="Shagi.time home service: tanya layanan shabu dan grill di rumah, area jangkauan, minimal order, dan pilihan paket lewat WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Home Service — Shagi.time">
+  <meta property="og:description" content="Makan shabu & grill rame-rame di rumah. Tanyakan area, paket, dan ketersediaan ke Shagi.time.">
+  <meta property="og:image" content="../assets/images/og-shagi.svg">
+  <meta name="theme-color" content="#fffaf3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style/reset.css">
+  <link rel="stylesheet" href="../style/variables.css">
+  <link rel="stylesheet" href="../style/base.css">
+  <link rel="stylesheet" href="../style/components.css">
+  <link rel="stylesheet" href="../style/pages/home-service.css">
+  <script defer src="../script/data/branch-data.js"></script>
+  <script defer src="../script/main.js"></script>
+</head>
+<body data-root="..">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="../index.html" aria-label="Shagi.time, ke beranda">shagi<span class="brand__dot">.</span>time</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Buka menu"><span class="nav__toggle-lines" aria-hidden="true"></span></button>
+      <ul class="nav__links" id="primary-links">
+        <li><a href="../index.html">Beranda</a></li><li><a href="menu.html">Menu</a></li><li><a href="lokasi.html">Lokasi</a></li><li><a href="home-service.html" aria-current="page">Home service</a></li><li><a href="reels.html">Reels</a></li><li><a href="kontak.html">Kontak</a></li>
+        <li><a class="button button--tomato nav__order" href="#" data-whatsapp data-message="Halo Shagi.time, aku mau tanya home service.">Tanya home service</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="service-hero">
+      <div class="container service-hero__grid">
+        <div data-reveal>
+          <p class="eyebrow">Mager keluar? Kami denger.</p>
+          <h1>Shabu &amp; grill<br><span>di rumah.</span></h1>
+          <p class="service-hero__lead">Bikin acara makan rame-rame jadi lebih praktis. Detail layanan menyesuaikan lokasi dan kebutuhan—chat dulu, nanti kita obrolin.</p>
+          <a class="button button--tomato" href="#" data-whatsapp data-message="Halo Shagi.time, aku mau tanya home service. Lokasiku: ... Jumlah orang: ...">Tanya via WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="service-hero__photo photo-placeholder photo-placeholder--dark" role="img" aria-label="Placeholder foto home service Shagi.time" data-reveal>FOTO ACARA DI RUMAH</div>
+      </div>
+    </section>
+
+    <section class="section service-details">
+      <div class="container">
+        <div class="section-heading" data-reveal><div><p class="eyebrow">Biar jelas dari awal</p><h2>Yang perlu<br>kita cocokin.</h2></div></div>
+        <div class="service-details__grid">
+          <article class="service-fact" data-reveal><span>01</span><h3>Area jangkauan</h3><p>Perlu konfirmasi. Kirim pin lokasi atau nama daerah lewat WhatsApp untuk cek ketersediaan layanan.</p></article>
+          <article class="service-fact" data-reveal><span>02</span><h3>Minimal order</h3><p>Perlu konfirmasi sesuai lokasi dan kebutuhan acara. Kasih tahu perkiraan jumlah orang saat chat.</p></article>
+          <article class="service-fact" data-reveal><span>03</span><h3>Paket &amp; harga</h3><p>Detail paket, harga, ongkos jalan, alat, dan bahan perlu dikonfirmasi sebelum booking.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-how">
+      <div class="container service-how__layout">
+        <div data-reveal><p class="eyebrow">Gampang kok</p><h2>Pesan<br>empat langkah.</h2></div>
+        <ol class="service-steps">
+          <li data-reveal><span>1</span><div><h3>Chat Shagi.time</h3><p>Kirim tanggal acara, lokasi, dan jumlah orang.</p></div></li>
+          <li data-reveal><span>2</span><div><h3>Cek area &amp; paket</h3><p>Kami konfirmasi jangkauan, minimal order, isi paket, dan biayanya.</p></div></li>
+          <li data-reveal><span>3</span><div><h3>Sepakati detail</h3><p>Pastikan ketersediaan jadwal dan kebutuhan acara sebelum mengunci pesanan.</p></div></li>
+          <li data-reveal><span>4</span><div><h3>Siap makan bareng</h3><p>Detail kedatangan dan setup disepakati langsung saat konfirmasi.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="service-package">
+      <div class="container service-package__inner" data-reveal>
+        <div class="sticker sticker--round service-package__sticker">Tanya<br>dulu<br>gratis</div>
+        <p class="eyebrow">Belum ada detail paket terkonfirmasi</p>
+        <h2>Ceritain<br>acaramu.</h2>
+        <p>Kasih tahu tanggal, lokasi, dan jumlah orang. Tim Shagi.time akan bantu cek pilihan paket yang tersedia—harga final dikonfirmasi sebelum booking.</p>
+        <a class="button button--light" href="#" data-whatsapp data-message="Halo Shagi.time, aku mau tanya home service. Lokasi: ... Tanggal: ... Jumlah orang: ...">Halo Shagi.time, mau tanya</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><div class="footer__grid">
+      <div><a class="brand" href="../index.html">shagi<span class="brand__dot">.</span>time</a><p>Waktunya shabu &amp; grill.<br>By jualan.ameng · sejak 2020.</p></div>
+      <div><p class="eyebrow">Jelajahi</p><ul class="footer__links"><li><a href="../index.html">Beranda</a></li><li><a href="menu.html">Menu</a></li><li><a href="lokasi.html">Lokasi</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
+      <div><p class="eyebrow">Sapa kami</p><ul class="footer__links"><li><a href="#" data-social="instagram">Instagram @shagi.time</a></li><li><a href="#" data-social="whatsapp">WhatsApp</a></li><li><a href="#" data-social="website">msha.ke/shagi.time</a></li></ul></div>
+    </div><div class="footer__bottom">© 2026 Shagi.time by jualan.ameng</div></div>
+  </footer>
+  <a class="floating-wa" href="#" data-whatsapp data-message="Halo Shagi.time, aku mau tanya home service." aria-label="Tanya home service lewat WhatsApp">WA</a>
+</body>
+</html>

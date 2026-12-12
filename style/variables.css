@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light;
+  --color-paper: #fffaf3;
+  --color-cream: #f3d9d3;
+  --color-pink: #eebbb2;
+  --color-tomato: #c83725;
+  --color-tomato-dark: #9f281c;
+  --color-ink: #25211e;
+  --color-muted: #746b63;
+  --color-leaf: #536b3c;
+  --color-yellow: #f0c84b;
+  --color-line: #d8c9bc;
+
+  --font-display: "Bricolage Grotesque", "Arial Black", sans-serif;
+  --font-body: "DM Sans", Arial, sans-serif;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4.5rem;
+  --space-7: 6rem;
+
+  --content-width: 1160px;
+  --page-gutter: clamp(1.1rem, 5vw, 4.5rem);
+  --border-ink: 2px solid var(--color-ink);
+  --shadow-print: 5px 5px 0 var(--color-ink);
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --content-width: 1200px;
+    --page-gutter: 5rem;
+  }
+}

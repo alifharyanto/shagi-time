@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak — Shagi.time | Tanya &amp; Pesan</title>
+  <meta name="description" content="Hubungi Shagi.time lewat WhatsApp, Instagram, atau msha.ke. Tanya menu, cabang, jam operasional, dan home service.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kontak — Shagi.time">
+  <meta property="og:description" content="Ada yang mau ditanyain? Chat Shagi.time, kami bantu cek.">
+  <meta property="og:image" content="../assets/images/og-shagi.svg">
+  <meta name="theme-color" content="#fffaf3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style/reset.css">
+  <link rel="stylesheet" href="../style/variables.css">
+  <link rel="stylesheet" href="../style/base.css">
+  <link rel="stylesheet" href="../style/components.css">
+  <link rel="stylesheet" href="../style/pages/kontak.css">
+  <script defer src="../script/data/branch-data.js"></script>
+  <script defer src="../script/main.js"></script>
+</head>
+<body data-root="..">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="../index.html" aria-label="Shagi.time, ke beranda">shagi<span class="brand__dot">.</span>time</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Buka menu"><span class="nav__toggle-lines" aria-hidden="true"></span></button>
+      <ul class="nav__links" id="primary-links">
+        <li><a href="../index.html">Beranda</a></li><li><a href="menu.html">Menu</a></li><li><a href="lokasi.html">Lokasi</a></li><li><a href="home-service.html">Home service</a></li><li><a href="reels.html">Reels</a></li><li><a href="kontak.html" aria-current="page">Kontak</a></li>
+        <li><a class="button button--tomato nav__order" href="#" data-whatsapp data-message="Halo Shagi.time!">Chat WhatsApp</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="contact-hero">
+      <div class="container contact-hero__grid">
+        <div data-reveal><p class="eyebrow">Punya pertanyaan?</p><h1>Gas,<br><span>tanya aja.</span></h1><p>Menu, jam buka, lokasi, home service—nggak usah sungkan. Kami bantu cek.</p></div>
+        <div class="contact-hero__stamp sticker sticker--round" aria-hidden="true">Bales<br>via WA<br>ya!</div>
+      </div>
+    </section>
+    <section class="section contact-main">
+      <div class="container contact-main__grid">
+        <div class="contact-form-wrap" data-reveal>
+          <p class="eyebrow">Kirim pesan</p>
+          <h2>Mulai dari<br>halo dulu.</h2>
+          <form data-wa-form>
+            <label for="contact-name">Nama</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required placeholder="Nama kamu">
+            <label for="contact-message">Pesan</label>
+            <textarea id="contact-message" name="message" rows="5" required placeholder="Mau tanya apa?"></textarea>
+            <button class="button button--tomato" type="submit">Lanjut ke WhatsApp ↗</button>
+            <p class="form-note">Pesan akan terbuka di WhatsApp, bukan dikirim lewat website.</p>
+          </form>
+        </div>
+        <div class="contact-direct" data-reveal>
+          <div class="contact-direct__row"><span class="eyebrow">WhatsApp</span><a href="#" data-whatsapp data-whatsapp-number data-message="Halo Shagi.time!"></a></div>
+          <div class="contact-direct__row"><span class="eyebrow">Instagram</span><a href="#" data-social="instagram">@shagi.time ↗</a></div>
+          <div class="contact-direct__row"><span class="eyebrow">Link lainnya</span><a href="#" data-social="website">msha.ke/shagi.time ↗</a></div>
+          <p class="contact-direct__hours">Jam buka semua cabang: perlu konfirmasi. Chat dulu sebelum mampir, ya.</p>
+        </div>
+      </div>
+    </section>
+    <section class="contact-branches">
+      <div class="container">
+        <p class="eyebrow">Alamat cabang</p>
+        <h2>Datang langsung?</h2>
+        <div class="contact-branches__list" data-contact-branches></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><div class="footer__grid">
+      <div><a class="brand" href="../index.html">shagi<span class="brand__dot">.</span>time</a><p>Waktunya shabu &amp; grill.<br>By jualan.ameng · sejak 2020.</p></div>
+      <div><p class="eyebrow">Jelajahi</p><ul class="footer__links"><li><a href="../index.html">Beranda</a></li><li><a href="menu.html">Menu</a></li><li><a href="lokasi.html">Lokasi</a></li><li><a href="home-service.html">Home service</a></li></ul></div>
+      <div><p class="eyebrow">Sapa kami</p><ul class="footer__links"><li><a href="#" data-social="instagram">Instagram @shagi.time</a></li><li><a href="#" data-social="whatsapp">WhatsApp</a></li><li><a href="#" data-social="website">msha.ke/shagi.time</a></li></ul></div>
+    </div><div class="footer__bottom">© 2026 Shagi.time by jualan.ameng</div></div>
+  </footer>
+  <a class="floating-wa" href="#" data-whatsapp data-message="Halo Shagi.time! Aku mau tanya." aria-label="Hubungi Shagi.time lewat WhatsApp">WA</a>
+</body>
+</html>
