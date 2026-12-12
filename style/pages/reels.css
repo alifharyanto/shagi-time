@@ -32,11 +32,13 @@
 
 .reels-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
+  justify-items: center;
 }
 
 .reel-card {
+  width: min(100%, 540px);
   min-width: 0;
   padding-bottom: 1rem;
   border-bottom: 1.5px solid var(--color-ink);
@@ -89,11 +91,18 @@
 }
 
 @media (min-width: 768px) {
-  .reels-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.2rem; }
+  .reels-grid {
+    gap: 2rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .reel-card__thumbnail { min-height: 320px; }
 }
 
 @media (min-width: 1024px) {
-  .reels-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  .reels-grid { gap: 2.5rem; }
   .reel-card__thumbnail { min-height: 380px; }
+}
+
+@media (min-width: 1280px) {
+  .reels-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

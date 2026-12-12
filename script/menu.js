@@ -30,7 +30,7 @@
       lightboxImage.hidden = true;
       lightboxFallback.hidden = false;
     };
-    if (item.image) lightboxImage.src = `${root}/${item.image}`;
+    if (item.image) lightboxImage.src = `${root}/${item.image.replace(/^\/+/, "")}`;
   }
 
   function openLightbox(index) {
@@ -71,14 +71,19 @@
       frame.setAttribute("aria-label", `Placeholder foto ${item.title}`);
       frame.textContent = `FOTO MENU — ${item.title.toUpperCase()}`;
       if (item.image) {
+        const fallbackText = frame.textContent;
         const image = document.createElement("img");
-        image.src = `${root}/${item.image}`;
         image.alt = item.title;
         image.loading = "lazy";
         image.addEventListener("load", () => {
-          frame.replaceChildren(image);
           frame.classList.remove("photo-placeholder");
+          frame.setAttribute("aria-label", item.title);
         });
+        image.addEventListener("error", () => {
+          frame.replaceChildren(document.createTextNode(fallbackText));
+        });
+        frame.replaceChildren(image);
+        image.src = `${root}/${item.image.replace(/^\/+/, "")}`;
       }
       openButton.append(frame);
       card.append(openButton);

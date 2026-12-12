@@ -20,13 +20,18 @@
     photo.textContent = `FOTO SUASANA — ${branch.name.toUpperCase()}`;
     const image = document.createElement("img");
     if (branch.photo) {
-      image.src = `${root}/${branch.photo}`;
+      const fallbackText = photo.textContent;
       image.alt = `Suasana cabang Shagi.time ${branch.name}`;
       image.loading = "lazy";
       image.addEventListener("load", () => {
-        photo.replaceChildren(image);
         photo.classList.remove("photo-placeholder");
+        photo.setAttribute("aria-label", image.alt);
       });
+      image.addEventListener("error", () => {
+        photo.replaceChildren(document.createTextNode(fallbackText));
+      });
+      photo.replaceChildren(image);
+      image.src = `${root}/${branch.photo.replace(/^\/+/, "")}`;
     }
     panel.append(photo);
 

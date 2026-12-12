@@ -39,14 +39,19 @@
     thumbnail.setAttribute("aria-label", `Placeholder thumbnail Reel ${reel.caption}`);
     thumbnail.textContent = `REEL 0${index + 1}`;
     if (reel.thumbnail) {
+      const fallbackText = thumbnail.textContent;
       const image = document.createElement("img");
-      image.src = `${root}/${reel.thumbnail}`;
       image.alt = `Thumbnail Instagram Reel: ${reel.caption}`;
       image.loading = "lazy";
       image.addEventListener("load", () => {
-        thumbnail.replaceChildren(image);
         thumbnail.classList.remove("photo-placeholder", "photo-placeholder--dark");
+        thumbnail.setAttribute("aria-label", image.alt);
       });
+      image.addEventListener("error", () => {
+        thumbnail.replaceChildren(document.createTextNode(fallbackText));
+      });
+      thumbnail.replaceChildren(image);
+      image.src = `${root}/${reel.thumbnail.replace(/^\/+/, "")}`;
     }
     const caption = document.createElement("h2");
     caption.textContent = reel.caption;
@@ -75,7 +80,7 @@
 
   if (embedScriptRequested && !document.querySelector('script[data-instagram-embed]')) {
     const script = document.createElement("script");
-    script.src = "//www.instagram.com/embed.js";
+    script.src = "https://www.instagram.com/embed.js";
     script.async = true;
     script.dataset.instagramEmbed = "true";
     script.onload = () => {
